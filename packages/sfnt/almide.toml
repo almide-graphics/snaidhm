@@ -1,0 +1,11 @@
+# Fonts read from their bytes: TrueType, CFF, collections
+[package]
+name = "sfnt"
+version = "0.1.0"
+edition = "2026"
+
+[permissions]
+allow = ["FS.read", "IO", "Abort"]
+fs = ["*"]
+
+[dependencies]

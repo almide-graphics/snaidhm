@@ -6,10 +6,10 @@
 //   almide run examples/wayland/main.almd -- 3000    close itself after 3 s
 
 import env
-import self.wayland.window as window
+import wayland.window as window
 import self.cpu.canvas as canvas
-import self.native.fonts as fonts
-import self.sfnt as sfnt
+import sfnt.native.fonts as fonts
+import sfnt.sfnt as sfnt
 
 fn cp(s: String) -> List[Int] = {
   let cs = string.to_list(s)

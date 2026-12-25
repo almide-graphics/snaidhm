@@ -1,7 +1,7 @@
 // The Wayland wire format: what libwayland puts on the socket for the same
 // requests, byte for byte, and events split back out of a stream.
 
-import self.wayland.wire as wire
+import self.wire as wire
 
 test "a string argument: length with the NUL, bytes, padded to a word" {
   // "wl_shm": 7 bytes with its NUL, two words of bytes.

@@ -1,4 +1,4 @@
-import self.wayland.text_input as ti
+import self.text_input as ti
 
 test "byte offsets become character indices" {
   // "にほん": three characters of three bytes each.

@@ -9,8 +9,8 @@ import self as snaidhm
 import self.web.gpu as gpu
 import self.native.window as window
 import self.native.frame as frame
-import self.native.fonts as fonts
-import self.sfnt as sfnt
+import sfnt.native.fonts as fonts
+import sfnt.sfnt as sfnt
 import self.text as text
 
 fn label(text: String, size: Float, x: Float, y: Float, color: List[Float]) -> snaidhm.TextSpec =

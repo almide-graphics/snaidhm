@@ -15,10 +15,10 @@
 
 import io
 import unix
-import self.wayland.client as client
-import self.wayland.text_input as ti
-import self.wayland.wire as wire
-import self.wayland.xkb as xkb
+import self.client as client
+import self.text_input as ti
+import self.wire as wire
+import self.xkb as xkb
 
 // Input kinds and key codes: the values snaidhm.native.window uses (the
 // DOM's), so a UI reads either window the same way.

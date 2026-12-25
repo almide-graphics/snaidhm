@@ -79,7 +79,7 @@ failure, so it is worth catching in CI.
 
 ## Fonts
 
-`src/sfnt.almd` reads fonts from their bytes, in Almide on every target:
+`packages/sfnt/src/sfnt.almd` reads fonts from their bytes, in Almide on every target:
 TrueType and OpenType, single fonts and collections (`.ttc`), glyf outlines
 (`truetype.almd`) and CFF outlines, CID-keyed or not (`cff.almd`) — the form
 Japanese and other CJK fonts such as Hiragino and Noto Sans CJK take — with
@@ -99,7 +99,7 @@ const { instance } = await WebAssembly.instantiate(bytes, { wasi_snapshot_previe
 wasi.setMemory(instance.exports.memory);
 ```
 
-`src/sfnt_test.almd` runs the reader over a font collection built to reach
+`packages/sfnt/tests/sfnt_test.almd` runs the reader over a font collection built to reach
 every path of it (`test/font-oracle/make_fixture.py`), against outputs checked
 with fontTools. `python3 test/font-oracle/oracle.py FONT [FACE] [--codes all]`
 compares any installed font the same way.

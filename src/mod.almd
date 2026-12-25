@@ -5,7 +5,7 @@
 
 import fs
 import self.web.gpu as gpu
-import self.sfnt as sfnt
+import sfnt.sfnt as sfnt
 import self.coarse as coarse
 import self.text as text
 import math

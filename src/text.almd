@@ -22,7 +22,7 @@
 // coarse.almd).
 
 import self.web.gpu as gpu
-import self.sfnt as sfnt
+import sfnt.sfnt as sfnt
 import self.glyph as glyph
 
 /// Atlas edge in pixels.

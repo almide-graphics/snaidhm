@@ -11,7 +11,7 @@
 // out the same size there, only sharper. Code that draws never multiplies by
 // the scale — it cannot forget to.
 
-import self.sfnt as sfnt
+import sfnt.sfnt as sfnt
 import self.glyph as glyph
 
 /// `w` x `h` pixels, `scale` pixels per unit; drawing lands only inside the

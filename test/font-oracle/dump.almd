@@ -6,8 +6,8 @@
 import env
 import fs
 import io
-import self.sfnt as sfnt
-import self.sfnt_describe as describe
+import sfnt.sfnt as sfnt
+import sfnt.sfnt_describe as describe
 
 effect fn main() -> Unit = {
   let args = env.args()

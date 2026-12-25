@@ -2,7 +2,7 @@
 
   python3 test/font-oracle/make_fixture.py
 
-Writes src/sfnt_test.almd: a four-face TrueType Collection (base64) made to
+Writes packages/sfnt/tests/sfnt_test.almd: a four-face TrueType Collection (base64) made to
 walk every path of sfnt.almd, cff.almd and truetype.almd, and per face the
 text sfnt_describe.almd must produce. The goldens are this implementation's
 own output — written only after oracle.py has checked every one of them

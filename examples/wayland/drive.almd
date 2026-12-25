@@ -11,8 +11,8 @@
 // `sleep MS` waits.
 
 import env
-import self.wayland.client as client
-import self.wayland.wire as wire
+import wayland.client as client
+import wayland.wire as wire
 
 var manager = 0
 var seat = 0

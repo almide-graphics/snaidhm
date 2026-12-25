@@ -2,7 +2,7 @@
 //
 // Almide Int = i64 = BigInt in JS. B() wraps returns, N() unwraps args.
 
-// Fonts are read by Almide (src/sfnt.almd) from a file this page hands over
+// Fonts are read by Almide (packages/sfnt/src/sfnt.almd) from a file this page hands over
 // through WASI (wasi.js, snaidhm's host/wasi.js).
 
 import { createWasi } from "./wasi.js";

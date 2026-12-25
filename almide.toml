@@ -4,6 +4,8 @@ version = "0.1.0"
 description = "Compute-shader-first 2D/3D renderer for Almide"
 
 [dependencies]
+wayland = { path = "packages/wayland" }
+sfnt = { path = "packages/sfnt" }
 lumen = { git = "https://github.com/almide-graphics/lumen.git" }
 
 [targets]

@@ -2,7 +2,7 @@
 // aliases, `symbols[1]=` levels) and the minimal one a virtual keyboard
 // makes, whose keycodes mean nothing without it.
 
-import self.wayland.xkb as xkb
+import self.xkb as xkb
 
 let FULL = """
   xkb_keymap {

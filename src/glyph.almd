@@ -17,7 +17,7 @@
 // (see coarse.almd).
 
 import self.coarse as coarse
-import self.sfnt as sfnt
+import sfnt.sfnt as sfnt
 
 /// A glyph's coverage bitmap and where it sits relative to the pen: its top
 /// left pixel is `left` px right of the pen and `top` px above the baseline.

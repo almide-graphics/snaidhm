@@ -10,7 +10,7 @@
 import env
 import io
 import unix
-import self.wayland.wire as wire
+import self.wire as wire
 
 /// The wl_display object every client starts with.
 let DISPLAY = 1
